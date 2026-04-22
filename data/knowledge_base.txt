@@ -1,0 +1,21 @@
+Artificial Intelligence Overview
+
+Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, especially computer systems. These processes include learning, reasoning, and self-correction. AI has become one of the most transformative technologies of the 21st century.
+
+Machine Learning is a subset of AI that enables systems to learn and improve from experience without being explicitly programmed. It focuses on developing computer programs that can access data and use it to learn for themselves. Common types include supervised learning, unsupervised learning, and reinforcement learning.
+
+Deep Learning is a subset of machine learning that uses neural networks with many layers (hence "deep") to analyze various factors of data. It is particularly effective at tasks like image recognition, speech recognition, and natural language processing. Deep learning models require large amounts of data and significant computing power.
+
+Natural Language Processing (NLP) is a branch of AI that helps computers understand, interpret, and manipulate human language. NLP draws from many disciplines, including computer science and computational linguistics, to bridge the gap between human communication and computer understanding.
+
+Large Language Models (LLMs) are advanced AI systems trained on vast amounts of text data. They can generate human-like text, answer questions, summarize content, translate languages, and perform many other language tasks. Examples include GPT-4, Claude, and Gemini.
+
+Google Gemini is Google's most capable AI model, designed to be multimodal — understanding and working with text, code, audio, image, and video. Gemini comes in different sizes: Ultra, Pro, and Nano. The Pro version is accessible via the Google AI Studio API and is suitable for a wide range of tasks.
+
+LangChain is an open-source framework for building applications powered by language models. It provides tools, chains, agents, and memory modules that allow developers to build complex LLM-powered applications easily. LangChain supports both Python and JavaScript/TypeScript (LangChain.js).
+
+Retrieval-Augmented Generation (RAG) is an AI framework that enhances LLM outputs by retrieving relevant information from a knowledge base before generating a response. RAG helps reduce hallucinations, keeps responses grounded in facts, and allows LLMs to answer questions about private or up-to-date data without retraining.
+
+Vector Databases store data as high-dimensional vectors (embeddings) and enable fast similarity searches. They are essential for RAG systems where you need to find relevant documents based on semantic meaning. Popular options include Pinecone, Weaviate, Chroma, and FAISS.
+
+Embeddings are numerical vector representations of text (or other data) that capture semantic meaning. Similar texts will have vectors that are close together in the vector space. In RAG systems, both documents and queries are converted to embeddings to find the most relevant matches.
